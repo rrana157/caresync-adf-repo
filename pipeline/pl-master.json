@@ -4,6 +4,7 @@
 		"activities": [
 			{
 				"name": "Source to Silver",
+				"description": "Executing all the pipelines",
 				"type": "ExecutePipeline",
 				"dependsOn": [],
 				"policy": {
