@@ -5,6 +5,10 @@
 			"email_recipent": {
 				"type": "string",
 				"value": "bitoollearner@gmail.com"
+			},
+			"env": {
+				"type": "string",
+				"value": "DEV"
 			}
 		}
 	},
