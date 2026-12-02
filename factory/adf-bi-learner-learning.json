@@ -1,0 +1,12 @@
+{
+	"name": "adf-bi-learner-learning",
+	"properties": {
+		"globalParameters": {
+			"email_recipent": {
+				"type": "string",
+				"value": "bitoollearner@gmail.com"
+			}
+		}
+	},
+	"location": "centralindia"
+}
